@@ -33,7 +33,7 @@ The project uses a Brain MRI dataset containing **four classes**:
 * 🧠 Pituitary Tumor
 * ✅ No Tumor
 
-The dataset contains over **7000 MRI images** divided into training and testing folders.
+The dataset contains over **7200 MRI images** divided into training and testing folders.
 
 ---
 
@@ -117,62 +117,43 @@ DenseNet121 demonstrated excellent generalization with minimal overfitting compa
 ## 📁 Project Structure
 
 ```text
+## 📁 Project Structure
+
+```text
 Brain-Tumor-Classification/
 │
-├── Dataset/
-│   ├── Training/
-│   └── Testing/
+├── README.md                     # Project documentation
+├── .gitignore                    # Ignore unnecessary files
+├── Requirements.txt
 │
-├── CNN.py
-├── AlexNet.py
-├── DenseNet121.py
+├── models/
+│   ├── cnn.py                    # CNN model implementation
+│   ├── densenet121.py            # DenseNet121 model
+│   └── alexnet.py                # AlexNet model
 │
-├── Results/
-│   ├── Accuracy Graphs
-│   ├── Loss Graphs
-│   ├── Confusion Matrix
-│   └── Sample Predictions
+├── dataset/
+│   └── dataset_link.txt          # Kaggle dataset link
 │
-├── Research_Paper.pdf
-├── README.md
-└── requirements.txt
+├── images/
+│   ├── architecture.png
+│   ├── dataset_samples.png
+│   ├── cnn_accuracy.png
+│   ├── cnn_loss.png
+│   ├── densenet_accuracy.png
+│   ├── densenet_loss.png
+│   ├── alexnet_accuracy.png
+│   ├── alexnet_loss.png
+│   ├── confusion_matrix.png
+│   └── prediction_output.png
+│
+├── docs/
+│   ├── Project_Report.pdf
+│   └── Presentation.pdf
+│
+├── saved_model/
+│   └── brain_tumor_model.h5
+
 ```
-
----
-
-## 🚀 How to Run
-
-### Clone the repository
-
-```bash
-git clone https://github.com/your-username/Brain-Tumor-Classification.git
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the model
-
-```bash
-python DenseNet121.py
-```
-
-or
-
-```bash
-python AlexNet.py
-```
-
-or
-
-```bash
-python CNN.py
-```
-
----
 
 ## 📌 Future Enhancements
 
@@ -186,7 +167,7 @@ python CNN.py
 
 ## 👨‍💻 Author
 
-**Sunny**
+**Sankar**
 
 Bachelor of Technology (Computer Science Engineering)
 
